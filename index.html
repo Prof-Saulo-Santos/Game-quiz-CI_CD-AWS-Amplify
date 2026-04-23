@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>🎯 Quiz Game</title>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+
+    <body>
+        <div id="app">
+            <!-- START -->
+            <div id="start-screen" class="screen active">
+                <div class="logo">🎯</div>
+                <h1>QUIZ GAME</h1>
+                <p>Escolha uma categoria e teste seus conhecimentos!</p>
+                <div class="category-grid">
+                    <button class="cat-btn selected" data-cat="geral">
+                        <span class="cat-icon">🌍</span>
+                        <span class="cat-name">Geral</span>
+                    </button>
+                    <button class="cat-btn" data-cat="ciencia">
+                        <span class="cat-icon">🔬</span>
+                        <span class="cat-name">Ciência</span>
+                    </button>
+                    <button class="cat-btn" data-cat="historia">
+                        <span class="cat-icon">📜</span>
+                        <span class="cat-name">História</span>
+                    </button>
+                    <button class="cat-btn" data-cat="tech">
+                        <span class="cat-icon">💻</span>
+                        <span class="cat-name">Tecnologia</span>
+                    </button>
+                </div>
+                <button class="start-btn" id="start-btn">COMEÇAR QUIZ →</button>
+            </div>
+
+            <!-- QUIZ -->
+            <div id="quiz-screen" class="screen">
+                <div id="quiz-header">
+                    <span class="q-counter" id="q-counter">1/10</span>
+                    <div id="timer-bar-wrap">
+                        <div id="timer-bar"></div>
+                    </div>
+                    <span id="timer-text">20</span>
+                </div>
+                <div id="progress-dots"></div>
+                <div id="question-card">
+                    <div id="category-badge"></div>
+                    <div id="question-text"></div>
+                </div>
+                <div id="options"></div>
+                <div id="feedback"></div>
+            </div>
+
+            <!-- RESULT -->
+            <div id="result-screen" class="screen">
+                <div id="result-emoji"></div>
+                <h2 id="result-title"></h2>
+                <div class="score-ring" id="score-ring"><span id="ring-score"></span></div>
+                <div id="result-details">
+                    <div class="result-stat">
+                        <div class="rs-label">Corretas</div>
+                        <div class="rs-val" id="rs-correct"></div>
+                    </div>
+                    <div class="result-stat">
+                        <div class="rs-label">Erradas</div>
+                        <div class="rs-val" id="rs-wrong"></div>
+                    </div>
+                    <div class="result-stat">
+                        <div class="rs-label">Pontuação</div>
+                        <div class="rs-val" id="rs-score"></div>
+                    </div>
+                </div>
+                <div id="result-review"></div>
+                <button class="start-btn" id="play-again-btn">JOGAR NOVAMENTE</button>
+            </div>
+        </div>
+        <script type="module" src="/js/game.js"></script>
+    </body>
+</html>
